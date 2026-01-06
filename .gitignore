@@ -1,0 +1,6 @@
+# Go
+/bin/
+/pkg/
+
+# OS
+.DS_Store
